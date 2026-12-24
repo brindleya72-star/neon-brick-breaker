@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.brindleya72_star.twa",
+        "sha256_cert_fingerprints": ["54:7E:65:B9:AB:9F:E7:83:C0:D9:94:66:AB:1A:98:B6:D7:09:01:2C:FB:1A:2C:C3:41:39:17:5B:A6:5C:97:3F"]
+      }
+    }]
